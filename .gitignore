@@ -2,3 +2,12 @@
 .idea/
 __pycache__/
 .venv/
+
+.cache/
+.venv/
+.idea/
+__pycache__/
+check_results/
+/history.csv
+/final.csv
+/curves.png
